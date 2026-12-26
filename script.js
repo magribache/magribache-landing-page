@@ -1,7 +1,7 @@
 const devisForm = document.querySelector('form#devis-form');
 const submitButton = devisForm.querySelector('.submit');
 const statusMessage = devisForm.querySelector('.status');
-const crmEndpoint = 'http://localhost:3000/api/leads/website';
+const crmEndpoint = 'https://lyrical-ghostwhite-cormorant-80.hostingersite.com/api/leads/website';
 
 devisForm.addEventListener('submit', async function(event) {
   event.preventDefault()
